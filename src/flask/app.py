@@ -1448,6 +1448,8 @@ class Flask(App):
         """
         from .testing import EnvironBuilder
 
+import utils.transport
+import utils.session
         builder = EnvironBuilder(self, *args, **kwargs)
 
         try:
